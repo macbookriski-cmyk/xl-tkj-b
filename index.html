@@ -1,0 +1,504 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Class XI-TKJ-B</title>
+<meta name="claude:search" content="Website resmi kelas XI TKJ B SMK Negeri 1 Pebayuran, Teknik Komputer dan Jaringan. Berisi jadwal pelajaran, jadwal piket, struktur organisasi, galeri foto, kas kelas, pengumuman dan profil siswa. Tampilan biru tua dengan aksen emas. Mirip web kelas atau mading digital sekolah.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap">
+<style>
+/* Layout: sticky nav, split hero (text + group photo), then one band per section on a 1120px column.
+   Palette: navy from the class logo, one gold accent from its star. Type: Montserrat display (as in logo) + Inter body. */
+:root{
+  --bg:#f3f6f9; --surface:#ffffff; --surface-2:#e9eff5; --fg:#0b2238; --muted:#4a6176; --line:#d3dde7;
+  --navy:#052a45; --accent:#e8a92f; --on-accent:#052a45; --brand:#052a45; --on-brand:#ffffff;
+  --good:#17784a; --bad:#b4372c; --header:#f3f6f9;
+  --font-display:'Montserrat','Segoe UI',system-ui,sans-serif; --font-body:'Inter','Segoe UI',system-ui,sans-serif;
+  --gutter-l:max(16px,env(safe-area-inset-left,0px)); --gutter-r:max(16px,env(safe-area-inset-right,0px));
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#08141f; --surface:#0e2031; --surface-2:#13293d; --fg:#e8f0f7; --muted:#9db3c6; --line:#22405a;
+  --brand:#e8a92f; --on-brand:#052a45; --good:#52c48a; --bad:#f08577; --header:#08141f; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#08141f; --surface:#0e2031; --surface-2:#13293d; --fg:#e8f0f7; --muted:#9db3c6; --line:#22405a;
+  --brand:#e8a92f; --on-brand:#052a45; --good:#52c48a; --bad:#f08577; --header:#08141f; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--font-body);padding-block:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--header);z-index:30}
+h1,h2,h3{font-family:var(--font-display);line-height:1.15;margin:0;text-wrap:balance;letter-spacing:-.01em}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin-inline:auto;padding-left:var(--gutter-l);padding-right:var(--gutter-r)}
+section{scroll-margin-top:calc(72px + env(safe-area-inset-top,0px))}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--header);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:60px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 17px var(--font-display);white-space:nowrap;letter-spacing:.01em}
+.brand svg{flex:none}
+.nav{display:flex;gap:2px;overflow-x:auto;min-width:0;margin-left:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{padding:8px 12px;border-radius:8px;text-decoration:none;font:600 14px var(--font-body);color:var(--muted);white-space:nowrap}
+.nav a:hover{background:var(--surface-2);color:var(--fg)}
+
+/* hero */
+.hero{padding-block:56px 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px;align-items:center}
+.eyebrow{font:700 12px var(--font-display);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800;margin-top:14px;color:var(--fg)}
+.hero h1 span{display:block;font-size:.34em;letter-spacing:.3em;font-weight:600;color:var(--muted);margin-top:14px}
+.lead{margin-top:20px;max-width:52ch;color:var(--muted);font-size:1.05rem}
+.tagline{margin-top:18px;font:700 1.05rem var(--font-display);max-width:34ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:10px;font:700 14px var(--font-display);letter-spacing:.06em;text-decoration:none;text-transform:uppercase}
+.btn.primary{background:var(--brand);color:var(--on-brand)}
+.btn.ghost{border:2px solid var(--brand);color:var(--fg)}
+.btn:hover{filter:brightness(1.1)}
+.hero figure{margin:0;min-width:0}
+.hero img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.hero figcaption{margin-top:10px;font-size:13px;color:var(--muted)}
+.logo-chip{display:inline-block;background:#fdfcfa;border-radius:12px;padding:10px 14px;margin-bottom:26px;border:1px solid var(--line)}
+.logo-chip img{display:block;height:64px;width:auto;border:0;border-radius:0;aspect-ratio:auto}
+
+/* identity */
+.ident{background:var(--navy);color:#fff;padding-block:32px}
+.ident dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px 32px;margin:0}
+.ident dt{font:700 11px var(--font-display);letter-spacing:.16em;text-transform:uppercase;color:#f0c566}
+.ident dd{margin:4px 0 0;font:600 1.05rem var(--font-display)}
+
+/* sections */
+.sec{padding-block:72px}
+.sec.alt{background:var(--surface-2)}
+.sec-head{max-width:62ch;margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;margin-top:10px}
+.sec-head p{margin-top:12px;color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin-top:14px}
+.tag{display:inline-block;font:700 11px var(--font-display);letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--line);background:var(--surface);color:var(--muted);border-radius:99px;padding:3px 10px;vertical-align:middle}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.card h3{font-size:1.1rem;font-weight:700;margin-bottom:12px}
+
+.kas-big{font:800 clamp(2rem,5vw,3rem) var(--font-display);font-variant-numeric:tabular-nums;color:var(--fg)}
+.kas-label{font:700 12px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+
+ol.plain,ul.plain{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+ul.plain li{display:flex;gap:12px;align-items:flex-start}
+ul.plain li::before{content:"";flex:none;width:8px;height:8px;margin-top:.6em;border-radius:2px;background:var(--accent)}
+ol.ann{margin:0;padding:0;list-style:none;display:grid;gap:12px;counter-reset:a}
+ol.ann li{counter-increment:a;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:center;padding:14px 16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+ol.ann li::before{content:counter(a);width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font:700 14px var(--font-display)}
+
+/* schedule */
+.tabs{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:16px}
+.tab{flex:none;min-height:42px;padding:0 18px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--fg);font:600 14px var(--font-body);cursor:pointer}
+.tab[aria-selected="true"]{background:var(--brand);color:var(--on-brand);border-color:var(--brand)}
+.tab .dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-left:8px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:480px;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:13px 18px;border-bottom:1px solid var(--line);font-size:15px}
+th{font:700 11px var(--font-display);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);background:var(--surface-2)}
+tr:last-child td{border-bottom:0}
+td.num,th.num{text-align:right}
+tr.break td{background:var(--surface-2);color:var(--muted);font-style:italic}
+td.empty{color:var(--muted)}
+.in{color:var(--good);font-weight:600}.out{color:var(--bad);font-weight:600}
+
+/* piket */
+.piket{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.pk{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px}
+.pk b{display:block;font:700 12px var(--font-display);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.pk span{display:block;font:700 1.15rem var(--font-display);margin-top:4px}
+.pk.today{border:2px solid var(--accent)}
+.pk.today em{display:inline-block;font:700 11px var(--font-display);font-style:normal;letter-spacing:.1em;background:var(--accent);color:var(--on-accent);border-radius:99px;padding:2px 9px;margin-top:8px}
+.today-box .grp{font:800 1.6rem var(--font-display)}
+
+/* org */
+.org{display:grid;gap:18px;justify-items:center}
+.org-row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;width:100%}
+.node{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 20px;min-width:170px;text-align:center;flex:0 1 210px}
+.node b{display:block;font:700 12px var(--font-display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.node span{display:block;margin-top:4px;font-weight:600}
+.node.top1{background:var(--navy);border-color:var(--navy);color:#fff}
+.node.top1 b{color:#f0c566}
+.org-line{width:2px;height:20px;background:var(--line)}
+.empty-name{color:var(--muted);font-weight:400!important;font-style:italic}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.gal button{padding:0;border:0;background:var(--surface-2);border-radius:12px;overflow:hidden;cursor:zoom-in;grid-column:span 2;aspect-ratio:16/10;position:relative}
+.gal button:first-child{grid-column:span 4;grid-row:span 2;aspect-ratio:auto}
+.gal button:nth-child(2){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .35s}
+.gal button:hover img{transform:scale(1.03)}
+.gal .cap{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 10px;text-align:left;color:#fff;font:600 13px var(--font-body);background:linear-gradient(to top,rgba(5,20,34,.82),transparent)}
+.cats{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.cats .tag{background:var(--surface)}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(4,14,24,.93);display:grid;grid-template-rows:1fr auto;padding:max(16px,env(safe-area-inset-top,0px)) var(--gutter-r) max(16px,env(safe-area-inset-bottom,0px)) var(--gutter-l);gap:12px}
+.lb img{max-width:100%;max-height:100%;margin:auto;object-fit:contain;border-radius:8px;min-height:0}
+.lb-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;font-size:14px}
+.lb-bar div{display:flex;gap:8px}
+.lb button{min-height:42px;padding:0 16px;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;font:600 14px var(--font-body);cursor:pointer}
+
+/* students */
+.stu{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.st{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-width:0}
+.st i{flex:none;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--surface-2);font:700 13px var(--font-display);font-style:normal;color:var(--muted);font-variant-numeric:tabular-nums}
+.st span{color:var(--muted);font-size:14px;min-width:0;overflow-wrap:anywhere}
+
+/* quote */
+.quote{background:var(--navy);color:#fff;padding-block:84px}
+.quote blockquote{margin:0;max-width:26ch;font:800 clamp(1.7rem,4.2vw,3rem)/1.2 var(--font-display);text-wrap:balance}
+.quote blockquote::before{content:"";display:block;width:44px;height:44px;margin-bottom:22px;background:var(--accent);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.quote p{margin-top:24px;color:#c3d3e0;max-width:50ch}
+
+footer{background:#031a2c;color:#c3d3e0;padding-block:44px calc(44px)}
+footer .wrap{display:grid;gap:8px}
+footer b{font:800 1rem var(--font-display);color:#fff;letter-spacing:.04em}
+footer .motto{font:700 13px var(--font-display);letter-spacing:.22em;color:#f0c566;margin-top:14px}
+footer .sub{font-style:italic}
+
+@media (max-width:820px){
+  .hero{padding-block:36px 44px}
+  .hero .wrap{grid-template-columns:minmax(0,1fr);gap:28px}
+  .sec{padding-block:52px}
+  .brand span{display:none}
+  .gal{grid-template-columns:repeat(2,1fr)}
+  .gal button,.gal button:first-child,.gal button:nth-child(2){grid-column:span 2;grid-row:auto;aspect-ratio:16/10}
+  .gal button:nth-child(n+3){grid-column:span 1}
+  .gal button:nth-child(n+3) .cap{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.gal img{transition:none}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#beranda" aria-label="Beranda XI TKJ B">
+      <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" fill="#e8a92f"/></svg>
+      <span>XI-TKJ-B</span>
+    </a>
+    <nav class="nav" aria-label="Menu utama">
+      <a href="#jadwal">Jadwal</a>
+      <a href="#piket">Piket</a>
+      <a href="#struktur">Struktur</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kas">Kas</a>
+      <a href="#pengumuman">Pengumuman</a>
+      <a href="#profil">Siswa</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<!-- 1. BERANDA -->
+<section class="hero" id="beranda">
+  <div class="wrap">
+    <div>
+      <div class="logo-chip"><img src="img/logo.png" alt="Logo Class XI-TKJ-B SMK Negeri 1 Pebayuran"></div>
+      <p class="eyebrow">Selamat datang di website resmi</p>
+      <h1>CLASS XI-TKJ-B <span>SMK NEGERI 1 PEBAYURAN</span></h1>
+      <p class="lead">Tempat berkumpulnya informasi, kreativitas, kebersamaan, dan perjalanan siswa kelas XI TKJ B. Website ini hadir sebagai pusat informasi digital untuk memudahkan seluruh siswa mengakses jadwal pelajaran, jadwal piket, struktur organisasi, galeri kegiatan, kas kelas, dan pengumuman terbaru.</p>
+      <p class="tagline">Bersama Membangun Kebersamaan, Mengukir Prestasi, dan Meraih Masa Depan.</p>
+      <div class="cta">
+        <a class="btn primary" href="#jadwal">Lihat jadwal</a>
+        <a class="btn ghost" href="#galeri">Galeri kelas</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/foto-3.jpg" alt="Siswa XI TKJ B berfoto bersama wali kelas di depan gedung RPS Elektronika" fetchpriority="high">
+      <figcaption>XI TKJ B di depan gedung RPS Elektronika</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="ident">
+  <div class="wrap">
+    <dl>
+      <div><dt>Nama kelas</dt><dd>XI TKJ B</dd></div>
+      <div><dt>Sekolah</dt><dd>SMK Negeri 1 Pebayuran</dd></div>
+      <div><dt>Jumlah siswa</dt><dd>28 siswa</dd></div>
+      <div><dt>Wali kelas</dt><dd>Bu Rina, S.Pd.</dd></div>
+      <div><dt>Tahun ajaran</dt><dd>2026/2027</dd></div>
+      <div><dt>Kompetensi keahlian</dt><dd>Teknik Komputer dan Jaringan</dd></div>
+    </dl>
+  </div>
+</div>
+
+<!-- 2. RINGKASAN -->
+<section class="sec" id="ringkasan">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Ringkasan kelas</p><h2>Yang perlu kamu tahu hari ini</h2></div>
+    <div class="grid2">
+      <div class="card">
+        <p class="kas-label">Kas kelas</p>
+        <p class="kas-big" id="saldoHome">Rp1.000.000</p>
+        <p style="margin-top:10px;color:var(--muted)">Kas kelas merupakan dana bersama yang dikelola untuk mendukung kebutuhan, kegiatan, dan kepentingan seluruh anggota kelas XI TKJ B.</p>
+        <p style="margin-top:14px"><a href="#kas" style="font-weight:600">Lihat catatan kas</a></p>
+      </div>
+      <div class="card today-box">
+        <p class="kas-label">Jadwal piket hari ini</p>
+        <p class="grp" id="piketHari" style="margin:4px 0 10px">Kelompok 1</p>
+        <p style="color:var(--muted);margin-bottom:12px">Kelompok piket harian bertanggung jawab menjaga kebersihan dan kenyamanan ruang kelas.</p>
+        <ul class="plain">
+          <li>Menyapu lantai kelas.</li>
+          <li>Menghapus papan tulis.</li>
+          <li>Merapikan meja dan kursi.</li>
+          <li>Membersihkan lingkungan kelas.</li>
+          <li>Menjaga kebersihan dan kerapian kelas.</li>
+        </ul>
+      </div>
+    </div>
+    <h3 style="margin:40px 0 16px;font-size:1.25rem">Pengumuman terbaru</h3>
+    <ol class="ann">
+      <li>Informasi kegiatan belajar mengajar.</li>
+      <li>Pengumpulan tugas dari guru mata pelajaran.</li>
+      <li>Jadwal kegiatan praktik kejuruan.</li>
+      <li>Informasi rapat dan musyawarah kelas.</li>
+      <li>Pemberitahuan kegiatan sekolah.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 3. JADWAL PELAJARAN -->
+<section class="sec alt" id="jadwal">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Jadwal pelajaran</p>
+      <h2>Kegiatan belajar Senin sampai Sabtu</h2>
+      <p>Berisi nama mata pelajaran, guru pengajar, jam pelajaran, waktu istirahat, dan jadwal praktik kejuruan.</p>
+    </div>
+    <div class="tabs" role="tablist" id="tabs" aria-label="Pilih hari"></div>
+    <div class="tbl"><table>
+      <thead><tr><th>Jam</th><th>Mata pelajaran</th><th>Guru</th></tr></thead>
+      <tbody id="jadwalBody"></tbody>
+    </table></div>
+    <p class="note"><span class="tag">Contoh</span> Susunan mapel dan jam di atas masih contoh. Nama guru diisi sesuai jadwal resmi sekolah.</p>
+  </div>
+</section>
+
+<!-- 4. JADWAL PIKET -->
+<section class="sec" id="piket">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Jadwal piket</p>
+      <h2>Kelas bersih, belajar nyaman</h2>
+      <p>Jadwal piket adalah pembagian tugas seluruh anggota kelas untuk menciptakan lingkungan belajar yang bersih, nyaman, dan tertib. Setiap kelompok wajib menjalankan tanggung jawab sesuai jadwal yang telah ditentukan.</p>
+    </div>
+    <div class="piket" id="piketGrid"></div>
+    <p class="note"><span class="tag">Contoh</span> Pembagian kelompok per hari bisa diganti sesuai keputusan kelas. Daftar anggota tiap kelompok diisi oleh sekretaris.</p>
+  </div>
+</section>
+
+<!-- 5. STRUKTUR -->
+<section class="sec alt" id="struktur">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">Struktur organisasi</p><h2>Pengurus kelas XI TKJ B</h2></div>
+    <div class="org">
+      <div class="node top1"><b>Wali kelas</b><span>Bu Rina, S.Pd.</span></div>
+      <div class="org-line"></div>
+      <div class="org-row">
+        <div class="node"><b>Ketua kelas</b><span class="empty-name">Nama belum diisi</span></div>
+        <div class="node"><b>Wakil ketua</b><span class="empty-name">Nama belum diisi</span></div>
+      </div>
+      <div class="org-line"></div>
+      <div class="org-row">
+        <div class="node"><b>Sekretaris 1</b><span class="empty-name">Nama belum diisi</span></div>
+        <div class="node"><b>Sekretaris 2</b><span class="empty-name">Nama belum diisi</span></div>
+        <div class="node"><b>Bendahara 1</b><span class="empty-name">Nama belum diisi</span></div>
+        <div class="node"><b>Bendahara 2</b><span class="empty-name">Nama belum diisi</span></div>
+      </div>
+      <div class="org-line"></div>
+      <div class="org-row">
+        <div class="node"><b>Seksi</b><span>Kebersihan</span></div>
+        <div class="node"><b>Seksi</b><span>Keamanan</span></div>
+        <div class="node"><b>Seksi</b><span>Perlengkapan</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. GALERI -->
+<section class="sec" id="galeri">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Galeri kegiatan kelas</p>
+      <h2>Cerita dan kenangan XI TKJ B</h2>
+      <p>Setiap momen memiliki cerita, setiap kebersamaan menjadi kenangan. Galeri ini mendokumentasikan perjalanan dan aktivitas siswa XI TKJ B, mulai dari kegiatan sekolah, kebersamaan bersama wali kelas, hingga berbagai momen yang tidak terlupakan.</p>
+    </div>
+    <div class="gal" id="gal">
+      <button type="button" data-i="0"><img src="img/foto-3.jpg" alt="Foto bersama kelas, kedua tangan terangkat" loading="lazy"><span class="cap">Foto bersama kelas</span></button>
+      <button type="button" data-i="1"><img src="img/foto-2.jpg" alt="Foto kelas dengan selfie salah satu siswa di depan" loading="lazy"><span class="cap">Kebersamaan siswa</span></button>
+      <button type="button" data-i="2"><img src="img/foto-4.jpg" alt="Siswa berpose kompak bersama wali kelas" loading="lazy"><span class="cap">Bersama wali kelas</span></button>
+      <button type="button" data-i="3"><img src="img/foto-1.jpg" alt="Siswa tertawa sambil menutup mulut" loading="lazy"><span class="cap">Momen yang tak terlupakan</span></button>
+      <button type="button" data-i="4"><img src="img/foto-5.jpg" alt="Siswa berpose menunjuk ke kamera" loading="lazy"><span class="cap">Kenangan XI TKJ B</span></button>
+    </div>
+    <div class="cats" aria-label="Kategori galeri">
+      <span class="tag">Foto bersama kelas</span><span class="tag">Kegiatan sekolah</span><span class="tag">Praktik kejuruan</span><span class="tag">Kebersamaan siswa</span><span class="tag">Dokumentasi kegiatan</span><span class="tag">Kenangan XI TKJ B</span>
+    </div>
+  </div>
+</section>
+
+<!-- 7. KAS -->
+<section class="sec alt" id="kas">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Informasi kas kelas</p>
+      <h2>Keuangan kelas yang transparan</h2>
+      <p>Halaman ini mencatat dan memantau keuangan kelas: pembayaran, tanggal, total pemasukan, total pengeluaran, dan saldo akhir.</p>
+    </div>
+    <div class="grid2" style="margin-bottom:20px">
+      <div class="card"><p class="kas-label">Total pemasukan</p><p class="kas-big in" id="tIn" style="font-size:1.8rem">-</p></div>
+      <div class="card"><p class="kas-label">Total pengeluaran</p><p class="kas-big out" id="tOut" style="font-size:1.8rem">-</p></div>
+      <div class="card"><p class="kas-label">Saldo akhir kas</p><p class="kas-big" id="tSaldo" style="font-size:1.8rem">-</p></div>
+    </div>
+    <div class="tbl"><table>
+      <thead><tr><th>Tanggal</th><th>Keterangan</th><th class="num">Jumlah</th></tr></thead>
+      <tbody id="kasBody"></tbody>
+    </table></div>
+    <p class="note"><span class="tag">Contoh</span> Catatan di atas contoh yang cocok dengan saldo Rp1.000.000. Bendahara dapat mengganti dengan catatan per siswa.</p>
+  </div>
+</section>
+
+<!-- 8. PENGUMUMAN -->
+<section class="sec" id="pengumuman">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Pengumuman kelas</p>
+      <h2>Kabar penting dari kelas dan wali kelas</h2>
+      <p>Seluruh informasi penting mengenai kegiatan kelas, tugas sekolah, praktik kejuruan, rapat, dan pemberitahuan dari wali kelas disampaikan di sini.</p>
+    </div>
+    <ol class="ann">
+      <li>Informasi kegiatan belajar mengajar.</li>
+      <li>Pengumpulan tugas dari guru mata pelajaran.</li>
+      <li>Jadwal kegiatan praktik kejuruan.</li>
+      <li>Informasi rapat dan musyawarah kelas.</li>
+      <li>Pemberitahuan kegiatan sekolah.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- 9. PROFIL SISWA -->
+<section class="sec alt" id="profil">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Profil siswa</p>
+      <h2>28 siswa, satu keluarga besar XI TKJ B</h2>
+      <p>Setiap anggota kelas merupakan bagian penting dari keluarga besar XI TKJ B.</p>
+    </div>
+    <div class="stu" id="stu"></div>
+    <p class="note">Nama lengkap siswa akan ditampilkan sesuai nomor absen.</p>
+  </div>
+</section>
+
+<!-- 10. MOTIVASI -->
+<section class="quote" id="motivasi">
+  <div class="wrap">
+    <blockquote>Jangan hanya menjadi siswa yang hadir di kelas, tetapi jadilah siswa yang mampu memberikan perubahan.</blockquote>
+    <p>Terus belajar, terus berkembang, dan jangan pernah menyerah untuk meraih cita-cita.</p>
+  </div>
+</section>
+</main>
+
+<!-- 11. FOOTER -->
+<footer>
+  <div class="wrap">
+    <b>&copy; 2026 CLASS XI-TKJ-B</b>
+    <span>SMK NEGERI 1 PEBAYURAN</span>
+    <span class="sub">Official Class Information Website.</span>
+    <span class="motto">SOLIDARITAS &bull; KREATIVITAS &bull; PRESTASI</span>
+    <span>&ldquo;SATU KELAS, SATU KELUARGA, SATU TUJUAN.&rdquo;</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Foto galeri">
+  <img id="lbImg" alt="">
+  <div class="lb-bar"><span id="lbCap"></span><div><button type="button" id="lbPrev">Sebelumnya</button><button type="button" id="lbNext">Berikutnya</button><button type="button" id="lbX">Tutup</button></div></div>
+</div>
+
+<script>
+(function(){
+  var HARI=['Senin','Selasa','Rabu','Kamis','Jumat','Sabtu'];
+  var rp=function(n){return 'Rp'+n.toLocaleString('id-ID')};
+  var jsHari=new Date().getDay();               // 0 = Minggu
+  var hariIni=jsHari===0?-1:jsHari-1;           // indeks HARI, -1 = libur
+
+  /* ---- Jadwal (contoh) ---- */
+  var B='break';
+  var J=[
+    [['07.00 - 07.45','Upacara bendera'],['07.45 - 09.15','Matematika'],['09.15 - 09.30','Istirahat',B],['09.30 - 11.00','Bahasa Indonesia'],['11.00 - 12.30','Administrasi Infrastruktur Jaringan']],
+    [['07.00 - 08.30','Bahasa Inggris'],['08.30 - 10.00','Administrasi Sistem Jaringan'],['10.00 - 10.15','Istirahat',B],['10.15 - 12.30','Praktik kejuruan TKJ']],
+    [['07.00 - 08.30','Teknologi Layanan Jaringan'],['08.30 - 10.00','PAI dan Budi Pekerti'],['10.00 - 10.15','Istirahat',B],['10.15 - 11.45','Pendidikan Pancasila'],['11.45 - 12.30','Wali kelas dan literasi']],
+    [['07.00 - 09.15','Praktik kejuruan TKJ'],['09.15 - 09.30','Istirahat',B],['09.30 - 11.00','Administrasi Infrastruktur Jaringan'],['11.00 - 12.30','Matematika']],
+    [['07.00 - 08.30','Administrasi Sistem Jaringan'],['08.30 - 09.30','PJOK'],['09.30 - 09.45','Istirahat',B],['09.45 - 11.15','Bahasa Inggris']],
+    [['07.00 - 08.30','Sejarah'],['08.30 - 10.00','Seni Budaya'],['10.00 - 10.15','Istirahat',B],['10.15 - 12.00','Ekstrakurikuler']]
+  ];
+  var tabs=document.getElementById('tabs'),body=document.getElementById('jadwalBody');
+  function showDay(i){
+    [].forEach.call(tabs.children,function(t,k){t.setAttribute('aria-selected',k===i?'true':'false');t.tabIndex=k===i?0:-1});
+    body.innerHTML=J[i].map(function(r){
+      if(r[2]===B)return '<tr class="break"><td>'+r[0]+'</td><td colspan="2">'+r[1]+'</td></tr>';
+      return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td class="empty">Belum diisi</td></tr>';
+    }).join('');
+  }
+  HARI.forEach(function(h,i){
+    var b=document.createElement('button');b.type='button';b.className='tab';b.setAttribute('role','tab');
+    b.innerHTML=h+(i===hariIni?'<span class="dot" title="Hari ini"></span>':'');
+    b.addEventListener('click',function(){showDay(i)});
+    b.addEventListener('keydown',function(e){
+      var n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!n)return;
+      var k=(i+n+6)%6;showDay(k);tabs.children[k].focus();
+    });
+    tabs.appendChild(b);
+  });
+  showDay(hariIni<0?0:hariIni);
+
+  /* ---- Piket (contoh: 6 kelompok, satu per hari) ---- */
+  document.getElementById('piketGrid').innerHTML=HARI.map(function(h,i){
+    return '<div class="pk'+(i===hariIni?' today':'')+'"><b>'+h+'</b><span>Kelompok '+(i+1)+'</span>'+(i===hariIni?'<em>HARI INI</em>':'')+'</div>';
+  }).join('');
+  document.getElementById('piketHari').textContent=hariIni<0?'Hari Minggu, tidak ada piket':'Kelompok '+(hariIni+1)+' ('+HARI[hariIni]+')';
+
+  /* ---- Kas (contoh, saldo akhir Rp1.000.000) ---- */
+  var K=[
+    ['10 Agu 2026','Iuran kas bulan Agustus (28 siswa)',700000],
+    ['21 Agu 2026','Spidol dan penghapus papan tulis',-150000],
+    ['14 Sep 2026','Iuran kas bulan September (28 siswa)',700000],
+    ['28 Sep 2026','Fotokopi bahan praktik',-150000],
+    ['12 Okt 2026','Sapu dan alat kebersihan',-100000]
+  ];
+  var tin=0,tout=0;
+  document.getElementById('kasBody').innerHTML=K.map(function(r){
+    if(r[2]>0)tin+=r[2];else tout+=-r[2];
+    return '<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td class="num '+(r[2]>0?'in':'out')+'">'+(r[2]>0?'+':'-')+rp(Math.abs(r[2]))+'</td></tr>';
+  }).join('');
+  document.getElementById('tIn').textContent=rp(tin);
+  document.getElementById('tOut').textContent=rp(tout);
+  document.getElementById('tSaldo').textContent=rp(tin-tout);
+  document.getElementById('saldoHome').textContent=rp(tin-tout);
+
+  /* ---- Siswa ---- */
+  var s='';for(var n=1;n<=28;n++){s+='<div class="st"><i>'+(n<10?'0'+n:n)+'</i><span>Nama belum diisi</span></div>'}
+  document.getElementById('stu').innerHTML=s;
+
+  /* ---- Lightbox ---- */
+  var gal=document.getElementById('gal').querySelectorAll('button'),lb=document.getElementById('lb'),cur=0,opener=null;
+  function open(i){
+    cur=(i+gal.length)%gal.length;var img=gal[cur].querySelector('img');
+    document.getElementById('lbImg').src=img.src;document.getElementById('lbImg').alt=img.alt;
+    document.getElementById('lbCap').textContent=gal[cur].querySelector('.cap').textContent+'  ('+(cur+1)+'/'+gal.length+')';
+    lb.hidden=false;
+  }
+  function close(){lb.hidden=true;if(opener)opener.focus()}
+  [].forEach.call(gal,function(b,i){b.addEventListener('click',function(){opener=b;open(i);document.getElementById('lbX').focus()})});
+  document.getElementById('lbX').addEventListener('click',close);
+  document.getElementById('lbPrev').addEventListener('click',function(){open(cur-1)});
+  document.getElementById('lbNext').addEventListener('click',function(){open(cur+1)});
+  lb.addEventListener('click',function(e){if(e.target===lb)close()});
+  document.addEventListener('keydown',function(e){
+    if(lb.hidden)return;
+    if(e.key==='Escape')close();if(e.key==='ArrowRight')open(cur+1);if(e.key==='ArrowLeft')open(cur-1);
+  });
+})();
+</script>
+
+</body></html>
